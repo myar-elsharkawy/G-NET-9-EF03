@@ -9,6 +9,7 @@ using System.Threading.Tasks;
 
 namespace Assignment_3._1___EF_Core.Configurations
 {
+
     public class AttendeeConfigure : IEntityTypeConfiguration<Attendes>
     {
         public void Configure(EntityTypeBuilder<Attendes> builder)
